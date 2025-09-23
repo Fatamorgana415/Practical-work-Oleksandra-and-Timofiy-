@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <title>Інтернет-магазин Weleda</title>
+  <style>
+            header {
+            text-align: center;
+      padding: 20px;
+      background: #2e7d32;
+      color: white;
+      margin-top: 40px;
+         }
+    header h1 {
+      margin: 0;
+      font-size: 32px;
+         }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.4;
+      margin: 0 auto;
+      max-width: 900px;
+    }
+    nav ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      gap: 1em;
+    }
+    footer {
+      padding: 20px;
+      margin-top: 40px;
+      text-align: left;
+    }
+    footer span {
+        display: block;
+      color: white;
+      text-align: center;
+      background: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+  <!-- Учасник 1 Олександа Романіч: header -->
+  <header id="top">
+    <h1>Інтернет-магазин Weleda</h1>
+  <!-- Учасник 1 Олександа Романіч: nav -->
+  <nav>
+    <ul>
+      <li><a href="#products">Продукти</a></li>
+      <li><a href="#offers">Акції</a></li>
+      <li><a href="#media">Огляди</a></li>
+    </ul>
+  </nav>
+</header>
+  <main>
+    <!-- Учасник 2 Олександа Романіч: section з article -->
+    <section id="products">
+      <h2>Наші косметичні продукти</h2>
+      <article id="product1">
+        <h3>Weleda Skin Food</h3>
+        <p><strong>Ціна:</strong> 320 грн</p>
+        <p>100% натуральний крем, <mark>створений для догляду за сухою та дуже сухою шкірою.</mark> Насичена, текстура крему
+         з заспокійливими екстрактами органічної ромашки, календули і фіалки дарує відчуття комфорту, 
+         а тонізуючий екстракт розмарину освіжає втомлену і тьмяну шкіру. Органічні олії соняшнику та солодкого мигдалю 
+         глибоко живлять, бджолиний віск і ланолін забезпечують м’якість та ніжність шкірі.Універсальний крем для сухої шкіри. 
+        </p>
+        <!-- Учасник 3 Бондар Тимофій: figure + figcaption -->
+        <figure>
+          <img src="skin-food.jpg" alt="Weleda Skin Food" width="200" />
+          <figcaption>Weleda Skin Food — класичний крем</figcaption>
+        </figure>
+        <!-- Учасник 2 Олександа Романіч: список -->
+        <ul>
+          <li>Обʼєм: 75 мл</li>
+          <li>Тип шкіри: суха/чутлива</li>
+          <li>Сертифіковано NATRUE</li>
+        </ul>
+        <p>Дата додавання: <time datetime="2025-06-01">1 вересня 2025</time></p>
+      </article>
+      <article id="product2">
+        <h3>Weleda One Step Cleanser</h3>
+        <p><strong>Ціна:</strong> 450 грн</p>
+        <p>One Step Cleanser & Toner глибоко очищає і тонізує шкіру, покращує її зовнішній вигляд. 
+            Його <mark>можна використовувати для демакіяжу, уникаючи зони навколо очей.</mark> Лосьйон має приємну 
+            молочну консистенцію. Він містить екстракти кореня іриса та гамамелісу та справляє м’яку доглядальну дію.
+            </p>
+        <figure>
+          <img src="WeledaCleanser.jpg" alt="Weleda Almond Cream" width="200" />
+          <figcaption>Weleda Almond Soothing Cream</figcaption>
+        </figure>
+        <ul>
+          <li>Обʼєм: 100 мл</li>
+          <li>Заспокоює та зволожує</li>
+        </ul>
+      </article>
+      <article id="product3">
+        <h3>Weleda Citrus Deodorant</h3>
+        <p><strong>Ціна:</strong> 290 грн</p>
+        <p>Цей дезодорант завоював прихильність як жінок, так і чоловіків і підлітків. Приємний аромат лимону
+             та літсея кубеба дарують відчуття природної свіжості та бадьорості, а пряний петигрейн додає аромату 
+             ексклюзивності. Дезодорант <mark>забезпечує здоровий та надійний захист від запаху поту</mark> завдяки натуральним 
+             ефірним оліям та піклується про шкіру пахв за рахунок рослинних екстрактів, які попереджають подразнення. 
+             Швидко вбирається, не залишаючи відчуття липкості на шкірі. <mark>Без солей алюмінію</mark>.</p>
+        <figure>
+          <img src="citrus-deo.jpg" alt="Weleda Citrus Deodorant" width="200" />
+          <figcaption>Weleda Citrus Deodorant</figcaption>
+        </figure>
+        <ul>
+          <li>Обʼєм: 100 мл</li>
+          <li>Ефект: до 8 годин</li>
+        </ul>
+        <p>Дата додавання: <time datetime="2025-08-20">20 серпня 2025</time></p>
+      </article>
+      <!-- Учасник 2 Олександа Романіч: внутрішнє посилання -->
+      <p><a href="#offers">Перейти до акцій</a></p>
+    </section>
+    <!-- Учасник 2 Олександа Романіч: aside -->
+    <aside id="offers">
+      <h2>Акції</h2>
+      <p>Купи 2 продукти Weleda — отримай 15% знижки.</p>
+      <p>Безкоштовна доставка від 800 грн.</p>
+    </aside>
+    <!-- Учасник 3 Бондар Тимофій: мультимедіа -->
+    <section id="media">
+      <h2>Огляди продуктів</h2>
+      <h3>Аудіо-огляд</h3>
+      <!--  Учасник 3 Бондар Тимофій: аудіо-блок -->
+    <audio controls>
+  <source src="weledaQuietTime.mp3" type="audio/mpeg">
+</audio>
+      <h3>Відео-огляд</h3>
+      <!-- Учасник 3 Бондар Тимофій : відео -->
+      <video width="480" height="270" controls>
+  <source src="weleda__skin_food.mp4" type="video/mp4">
+</video>
+      <!-- Учасник 3 Бондар Тимофій : внутр. посилання -->
+      <p><a href="#product1">Перейти до Weleda Skin Food</a></p>
+      <p><a href="#product2">Перейти до Weleda One Step Cleanser</a></p>
+      <p><a href="#product3">Перейти до Weleda Citrus Deodorant</a></p>
+    </section>
+
+    <!-- Олександра Романіч Бондар Тимофій Додаткове завдання: canvas -->
+    <section id="canvas-section">
+      <h2>Графіка (canvas)</h2>
+      <canvas id="demoCanvas" width="400" height="120"></canvas>
+      <script>
+        const c = document.getElementById('demoCanvas');
+        const ctx = c.getContext('2d');
+        ctx.fillStyle = '#ffe0b2';
+        ctx.fillRect(10, 10, 100, 50);
+        ctx.beginPath();
+        ctx.arc(200, 60, 30, 0, Math.PI * 2);
+        ctx.fillStyle = '#a5d6a7';
+        ctx.fill();
+      </script>
+    </section>
+  </main>
+  <!-- Учасник 1 Олександра Романіч: footer -->
+  <footer>
+    <p>Умови доставки: протягом 2-4 робочих днів.</p>
+    <p>Контакти: info@weleda-shop.ua</p>
+    <p><a href="#top">Повернутися вгору</a></p>
+    <span>© 2025 Oleksandra Romanich Bondar Tymofii  Усі права захищені</span>
+  </footer>
+</body>
+</html>
